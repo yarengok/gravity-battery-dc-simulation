@@ -39,9 +39,22 @@ The overload test with a 10000 kg mass, 0.50 m/s and 1.67 A was blocked by the m
 
 ![Simulation results](gravity_battery_final_results.png)
 
-## Demonstration video
+## Demonstration Video
+
+The simulation video demonstrates five different operating conditions:
+
+- Reference charging and discharging cycle (3000 kg)
+- Increased mechanical load (5000 kg)
+- Reduced excitation current (1.00 A)
+- Operation without the transformer
+- Overload protection (10000 kg)
+
+The video also includes a comparison of round-trip efficiency results.
+
+**Video duration:** 3 minutes 56 seconds
 
 [Watch the simulation video on YouTube](https://youtu.be/MjrTeScwWjg)
+
 
 ## Screenshots
 
